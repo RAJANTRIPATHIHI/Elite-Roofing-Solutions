@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Roofing Solutions - Professional Roof Repair & Installation</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h2>Elite Roofing Solutions</h2>
+                </div>
+                <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link active" data-page="home">Home</a></li>
+                    <li><a href="#services" class="nav-link" data-page="services">Services</a></li>
+                    <li><a href="#about" class="nav-link" data-page="about">About Us</a></li>
+                    <li><a href="#gallery" class="nav-link" data-page="gallery">Gallery</a></li>
+                    <li><a href="#contact" class="nav-link" data-page="contact">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="page active">
+            <div class="hero">
+                <div class="hero-content">
+                    <h1 class="hero-title">Professional Roofing Services You Can Trust</h1>
+                    <p class="hero-subtitle">Quality craftsmanship, reliable service, and lasting protection for your home</p>
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary" onclick="navigateToPage('contact')">Get Free Quote</button>
+                        <button class="btn btn-secondary" onclick="navigateToPage('services')">Our Services</button>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="https://images.pexels.com/photos/323780/pexels-photo-323780.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Professional roofing work">
+                </div>
+            </div>
+
+            <div class="features-section">
+                <div class="container">
+                    <h2 class="section-title">Why Choose Us</h2>
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <div class="feature-icon">⚡</div>
+                            <h3>Fast Response</h3>
+                            <p>Emergency roof repairs available 24/7 to protect your home from further damage</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">✓</div>
+                            <h3>Licensed & Insured</h3>
+                            <p>Fully licensed professionals with comprehensive insurance coverage</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">⭐</div>
+                            <h3>Quality Materials</h3>
+                            <p>We use only premium roofing materials from trusted manufacturers</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">💰</div>
+                            <h3>Fair Pricing</h3>
+                            <p>Transparent pricing with detailed estimates and no hidden fees</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cta-section">
+                <div class="container">
+                    <h2>Ready to Fix Your Roof?</h2>
+                    <p>Contact us today for a free inspection and estimate</p>
+                    <button class="btn btn-primary" onclick="navigateToPage('contact')">Schedule Consultation</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="page">
+            <div class="container">
+                <div class="page-header">
+                    <h1>Our Roofing Services</h1>
+                    <p>Comprehensive roofing solutions for residential and commercial properties</p>
+                </div>
+
+                <div class="services-grid">
+                    <div class="service-card">
+                        <img src="https://images.pexels.com/photos/2219024/pexels-photo-2219024.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Roof repair service">
+                        <div class="service-content">
+                            <h3>Roof Repair</h3>
+                            <p>Expert repair services for leaks, damaged shingles, and storm damage. We diagnose issues quickly and provide lasting solutions to protect your home.</p>
+                            <ul class="service-features">
+                                <li>Leak detection and repair</li>
+                                <li>Shingle replacement</li>
+                                <li>Storm damage restoration</li>
+                                <li>Flashing repair</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <img src="https://images.pexels.com/photos/1249611/pexels-photo-1249611.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Roof installation">
+                        <div class="service-content">
+                            <h3>Roof Installation</h3>
+                            <p>Professional installation of new roofing systems using premium materials. Our expert team ensures proper installation for maximum durability.</p>
+                            <ul class="service-features">
+                                <li>Asphalt shingle roofing</li>
+                                <li>Metal roofing systems</li>
+                                <li>Tile roofing</li>
+                                <li>Flat roof installation</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <img src="https://images.pexels.com/photos/2219024/pexels-photo-2219024.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Roof inspection">
+                        <div class="service-content">
+                            <h3>Roof Inspection</h3>
+                            <p>Thorough inspection services to identify potential problems before they become major issues. Detailed reports with photo documentation.</p>
+                            <ul class="service-features">
+                                <li>Pre-purchase inspections</li>
+                                <li>Annual maintenance checks</li>
+                                <li>Insurance claim assessments</li>
+                                <li>Warranty inspections</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <img src="https://images.pexels.com/photos/159358/construction-site-build-construction-work-159358.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Roof maintenance">
+                        <div class="service-content">
+                            <h3>Roof Maintenance</h3>
+                            <p>Regular maintenance programs to extend the life of your roof. Preventive care saves money by avoiding costly repairs down the road.</p>
+                            <ul class="service-features">
+                                <li>Gutter cleaning</li>
+                                <li>Debris removal</li>
+                                <li>Sealant application</li>
+                                <li>Ventilation checks</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <img src="https://images.pexels.com/photos/210617/pexels-photo-210617.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Emergency roof repair">
+                        <div class="service-content">
+                            <h3>Emergency Services</h3>
+                            <p>24/7 emergency response for urgent roofing problems. Fast action to prevent water damage and secure your property.</p>
+                            <ul class="service-features">
+                                <li>Emergency leak repair</li>
+                                <li>Temporary tarping</li>
+                                <li>Storm damage response</li>
+                                <li>Same-day service available</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <img src="https://images.pexels.com/photos/1838640/pexels-photo-1838640.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Gutter services">
+                        <div class="service-content">
+                            <h3>Gutter Services</h3>
+                            <p>Complete gutter installation, repair, and maintenance to protect your roof and foundation from water damage.</p>
+                            <ul class="service-features">
+                                <li>Gutter installation</li>
+                                <li>Gutter repair & replacement</li>
+                                <li>Downspout installation</li>
+                                <li>Gutter guard installation</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="page">
+            <div class="container">
+                <div class="page-header">
+                    <h1>About Elite Roofing Solutions</h1>
+                    <p>Your trusted partner in roofing excellence</p>
+                </div>
+
+                <div class="about-content">
+                    <div class="about-image">
+                        <img src="https://images.pexels.com/photos/1216589/pexels-photo-1216589.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Roofing team at work">
+                    </div>
+                    <div class="about-text">
+                        <h2>Our Story</h2>
+                        <p>With over 20 years of experience in the roofing industry, Elite Roofing Solutions has built a reputation for excellence, integrity, and customer satisfaction. We started as a small family business and have grown into one of the most trusted roofing companies in the region.</p>
+                        <p>Our team of certified professionals is dedicated to providing the highest quality roofing services. We understand that your roof is one of your home's most important features, and we treat every project with the care and attention it deserves.</p>
+                    </div>
+                </div>
+
+                <div class="values-section">
+                    <h2 class="section-title">Our Core Values</h2>
+                    <div class="values-grid">
+                        <div class="value-card">
+                            <h3>Quality Workmanship</h3>
+                            <p>We never compromise on quality. Every project is completed to the highest standards using premium materials and proven techniques.</p>
+                        </div>
+                        <div class="value-card">
+                            <h3>Customer First</h3>
+                            <p>Your satisfaction is our priority. We listen to your needs, communicate clearly, and deliver results that exceed expectations.</p>
+                        </div>
+                        <div class="value-card">
+                            <h3>Integrity</h3>
+                            <p>Honest pricing, transparent processes, and reliable service. We build trust through consistent, ethical business practices.</p>
+                        </div>
+                        <div class="value-card">
+                            <h3>Safety</h3>
+                            <p>We maintain strict safety protocols to protect our team, your property, and your family throughout every project.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="stats-section">
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-number">20+</div>
+                            <div class="stat-label">Years Experience</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">5000+</div>
+                            <div class="stat-label">Projects Completed</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">100%</div>
+                            <div class="stat-label">Licensed & Insured</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">4.9★</div>
+                            <div class="stat-label">Customer Rating</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="page">
+            <div class="container">
+                <div class="page-header">
+                    <h1>Our Work Gallery</h1>
+                    <p>See the quality of our craftsmanship</p>
+                </div>
+
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="https://images.pexels.com/photos/323780/pexels-photo-323780.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Completed roofing project">
+                        <div class="gallery-overlay">
+                            <h3>Residential Roof Installation</h3>
+                            <p>Complete asphalt shingle roof replacement</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.pexels.com/photos/1216589/pexels-photo-1216589.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Roof repair project">
+                        <div class="gallery-overlay">
+                            <h3>Storm Damage Repair</h3>
+                            <p>Emergency repair and restoration</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.pexels.com/photos/1249611/pexels-photo-1249611.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Metal roofing installation">
+                        <div class="gallery-overlay">
+                            <h3>Metal Roof Installation</h3>
+                            <p>Commercial metal roofing system</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.pexels.com/photos/2219024/pexels-photo-2219024.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Flat roof repair">
+                        <div class="gallery-overlay">
+                            <h3>Flat Roof Restoration</h3>
+                            <p>Commercial flat roof waterproofing</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.pexels.com/photos/159358/construction-site-build-construction-work-159358.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Roof under construction">
+                        <div class="gallery-overlay">
+                            <h3>New Construction</h3>
+                            <p>Complete roof installation on new build</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.pexels.com/photos/210617/pexels-photo-210617.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Residential roofing">
+                        <div class="gallery-overlay">
+                            <h3>Residential Re-Roofing</h3>
+                            <p>Complete roof replacement with warranty</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.pexels.com/photos/1838640/pexels-photo-1838640.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Gutter installation">
+                        <div class="gallery-overlay">
+                            <h3>Gutter System</h3>
+                            <p>New gutter installation with guards</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.pexels.com/photos/2219024/pexels-photo-2219024.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Roof maintenance">
+                        <div class="gallery-overlay">
+                            <h3>Maintenance Service</h3>
+                            <p>Annual roof inspection and maintenance</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonials-section">
+                    <h2 class="section-title">What Our Customers Say</h2>
+                    <div class="testimonials-grid">
+                        <div class="testimonial-card">
+                            <div class="testimonial-rating">★★★★★</div>
+                            <p class="testimonial-text">"Elite Roofing did an outstanding job replacing our roof. Professional, efficient, and the quality is excellent. Highly recommend!"</p>
+                            <p class="testimonial-author">- Sarah M.</p>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="testimonial-rating">★★★★★</div>
+                            <p class="testimonial-text">"Fast response to our emergency leak. They came out the same day and fixed the problem quickly. Great service!"</p>
+                            <p class="testimonial-author">- John D.</p>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="testimonial-rating">★★★★★</div>
+                            <p class="testimonial-text">"Fair pricing, quality work, and excellent communication throughout the project. We couldn't be happier with our new roof."</p>
+                            <p class="testimonial-author">- Maria L.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="page">
+            <div class="container">
+                <div class="page-header">
+                    <h1>Contact Us</h1>
+                    <p>Get in touch for a free estimate</p>
+                </div>
+
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h2>Get Your Free Roof Inspection</h2>
+                        <p>Fill out the form and our team will contact you within 24 hours to schedule your free roof inspection and provide a detailed estimate.</p>
+
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <div class="contact-icon">📞</div>
+                                <div>
+                                    <h3>Phone</h3>
+                                    <p>(555) 123-4567</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon">📧</div>
+                                <div>
+                                    <h3>Email</h3>
+                                    <p>info@eliteroofing.com</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon">📍</div>
+                                <div>
+                                    <h3>Service Area</h3>
+                                    <p>Serving the greater metropolitan area</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon">⏰</div>
+                                <div>
+                                    <h3>Business Hours</h3>
+                                    <p>Mon-Fri: 7am - 6pm<br>Sat: 8am - 4pm<br>Emergency 24/7</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-container">
+                        <form id="contactForm" class="contact-form">
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="service">Service Needed</label>
+                                <select id="service" name="service">
+                                    <option value="">Select a service</option>
+                                    <option value="repair">Roof Repair</option>
+                                    <option value="installation">New Roof Installation</option>
+                                    <option value="inspection">Roof Inspection</option>
+                                    <option value="maintenance">Maintenance</option>
+                                    <option value="emergency">Emergency Service</option>
+                                    <option value="gutter">Gutter Services</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message *</label>
+                                <textarea id="message" name="message" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Send Message</button>
+                        </form>
+                        <div id="formMessage" class="form-message"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Elite Roofing Solutions</h3>
+                    <p>Professional roofing services with over 20 years of experience. Licensed, insured, and committed to excellence.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home" onclick="navigateToPage('home')">Home</a></li>
+                        <li><a href="#services" onclick="navigateToPage('services')">Services</a></li>
+                        <li><a href="#about" onclick="navigateToPage('about')">About Us</a></li>
+                        <li><a href="#gallery" onclick="navigateToPage('gallery')">Gallery</a></li>
+                        <li><a href="#contact" onclick="navigateToPage('contact')">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <ul class="footer-links">
+                        <li>Roof Repair</li>
+                        <li>Roof Installation</li>
+                        <li>Roof Inspection</li>
+                        <li>Emergency Services</li>
+                        <li>Gutter Services</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul class="footer-links">
+                        <li>Phone: (555) 123-4567</li>
+                        <li>Email: info@eliteroofing.com</li>
+                        <li>Emergency 24/7 Available</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Elite Roofing Solutions. All rights reserved. Licensed & Insured.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
